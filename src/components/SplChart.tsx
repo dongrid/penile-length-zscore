@@ -122,8 +122,6 @@ export default function SplChart({
   const axisColor = "#94a3b8";
   const textColor = "#64748b";
 
-  const keyOf = (c: (typeof curves)[0]) =>
-    ({ 2.5: "p25", 2.0: "p20", 1.0: "p10", 0: "med", [-1.0]: "m10", [-2.0]: "m20", [-2.5]: "m25" }) as Record<number, keyof typeof c>;
 
   const patientX = ageYears !== null ? toX(ageYears) : null;
   const patientY = measuredValue !== null ? toY(measuredValue) : null;
